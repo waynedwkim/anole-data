@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-11-24",
-  "totalEvents": 201,
+  "checkedAt": "2026-12-01",
+  "totalEvents": 200,
   "states": 25,
   "seriesTracked": 35,
-  "seriesWithEvents": 20,
+  "seriesWithEvents": 19,
   "empty": [
     {
       "id": "all-maryland-reptile-show",
@@ -16,6 +16,13 @@
       "id": "east-coast-reptile-super-expo",
       "name": "East Coast Reptile Super Expos",
       "website": "https://eastcoastreptilesuperexpos.com/info.html",
+      "upcoming": 0,
+      "lastDate": null
+    },
+    {
+      "id": "exotic-pet-expos",
+      "name": "Exotic Pet Expos (TN/KY/AL)",
+      "website": "https://www.exoticpetexpos.com/",
       "upcoming": 0,
       "lastDate": null
     },
@@ -112,13 +119,6 @@
     }
   ],
   "expiring": [
-    {
-      "id": "exotic-pet-expos",
-      "name": "Exotic Pet Expos (TN/KY/AL)",
-      "website": "https://www.exoticpetexpos.com/",
-      "upcoming": 1,
-      "lastDate": "2026-11-29"
-    },
     {
       "id": "hamburg-reptile-show",
       "name": "Hamburg Reptile Show",

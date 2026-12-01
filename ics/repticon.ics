@@ -9,31 +9,6 @@ X-WR-CALDESC:Repticon — dates verified against the organizer.
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:repticon-port-charlotte-2026-11-28@anole.app
-DTSTAMP:20260904T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Repticon Port Charlotte
-TRANSP:TRANSPARENT
-LOCATION:Port Charlotte\, FL
-URL:https://repticon.com/show-calendar/
-DESCRIPTION:Verified against the organizer's own schedule on 2026-09-04. Da
- tes can move\; confirm with the organizer before travelling.
-END:VEVENT
-BEGIN:VEVENT
-UID:repticon-raleigh-2026-11-28@anole.app
-DTSTAMP:20260829T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261130
-SUMMARY:Repticon Raleigh
-TRANSP:TRANSPARENT
-LOCATION:Agri Supply Exposition Center\, NC State Fairgrounds\, 4825 Trinit
- y Rd\, Raleigh\, NC
-URL:https://www.visitraleigh.com/event/repticon-2026/104758/
-DESCRIPTION:Verified against the organizer's own schedule on 2026-08-29. Da
- tes can move\; confirm with the organizer before travelling.
-END:VEVENT
-BEGIN:VEVENT
 UID:repticon-lakeland-2026-12-05@anole.app
 DTSTAMP:20260904T000000Z
 DTSTART;VALUE=DATE:20261205
