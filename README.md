@@ -26,3 +26,23 @@ Every event must carry a `source` URL where the date is verifiable. Events are c
 ## Submissions
 
 Run a show or shop we should list? Email kjs140611@gmail.com.
+
+## Tokyo directory
+
+The current Tokyo snapshot is served at the [raw data URL](https://raw.githubusercontent.com/waynedwkim/anole-data/main/v2/tokyo.json). GitHub Pages can retain an earlier revision because a commit made with the Actions repository token does not trigger a build for the legacy branch publishing source. The feed uses a monotonic revision so a client can detect older mirrors. [GitHub Pages publishing documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+
+The [Tokyo refresh workflow](.github/workflows/refresh-tokyo.yml) runs daily at 07:19 JST on the default branch and can also be run manually. It discovers occurrence dates from [Japan Reptiles Show](https://www.rep-japan.co.jp/jrs/), [Tokyo Reptiles World](https://www.tourep.jp/overview.html), [Aquarium Bus](https://aquariumbus.com/event/) and [Exotic Reptile Expo](https://reptile-expo-jp.com/). Published exhibitor links come from the official JRS roster for the matching year and edition. The setup checks new Tokyo branches in the [KENNY](https://www.kenny-exotic.com/shops/) and [Hachikura](https://hachikura.com/contact/) directories against first-party storefront evidence. Other independent stores enter the feed through editorial review. The workflow summary can surface a small set of store-shaped URLs from the event roster for review.
+
+Automatic source checks use Tokyo calendar dates, site-specific validators and each host's robots rules. Network failures, blocked requests and unrecognized formats keep the affected source's last validated records. A valid schedule can withdraw dates or publish a cancellation. The workflow commits only after the candidate passes validation. Automatically checked records retain their check date for up to 14 days when their validated content is unchanged.
+
+Reviewed breeders, independent shops and clinics are in [the editorial source](scripts/tokyo_editorial.json). Reopen the published evidence before moving a reviewed date forward. Check clinic contact and service evidence within 30 days and breeder inquiry availability within 90 days. Each breeder's inquiry scope comes from its official channel. Each public address belongs to a visitor-facing venue, store or clinic. Featured breeders have both evidence of breeding and a listing on a current official Tokyo roster.
+
+Request a correction, withdrawal, or addition via [Anole Support](https://waynedwkim.github.io/anole-data/support.html). Include the listing or event name and an official link. To withhold a record on the next refresh, add its ID to `hide` in the editorial source. A listing withdrawal also clears participant references in the next snapshot.
+
+Verified venue coordinates use [Taito City facility open data](https://www.city.taito.lg.jp/kusei/online/opendata/seikatu/shisethutizujouhou.html) for the Tokyo Metropolitan Industrial Trade Center Taito building and [Wikidata CC0 coordinates](https://www.wikidata.org/wiki/Q55532859) for the former Ariake Gymnastics Centre, identified by [Tokyo Big Sight's GYM-EX facility page](https://www.bigsight.jp/organizer/buildings/gym-ex/facilities/). The feed matches coordinates to the official venue name and address.
+
+```sh
+python -m unittest discover -s scripts -p 'test*tokyo*.py'
+python scripts/refresh_tokyo.py --check
+python scripts/refresh_tokyo.py --dry-run
+```
