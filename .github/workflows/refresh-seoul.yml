@@ -11,6 +11,8 @@ on:
       - "scripts/refresh_tokyo.py"
       - "scripts/tokyo_coordinates.py"
       - "scripts/test_refresh_seoul.py"
+      - "scripts/seoul_shop_candidates.py"
+      - "scripts/test_seoul_shop_candidates.py"
       - "scripts/seoul_editorial.json"
       - "v2/seoul.json"
 
@@ -30,7 +32,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m unittest discover -s scripts -p 'test_refresh_seoul.py'
+      - run: python -m unittest discover -s scripts -p 'test*seoul*.py'
       - run: python scripts/refresh_seoul.py --check
 
   collect:

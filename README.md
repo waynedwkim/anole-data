@@ -52,6 +52,8 @@ python scripts/refresh_tokyo.py --dry-run
 
 The [Seoul snapshot](https://raw.githubusercontent.com/waynedwkim/anole-data/main/v2/seoul.json) uses the same versioned payload as Tokyo with Korean and English directory descriptions. The pilot covers Seoul and selected listings in neighboring Incheon and Gyeonggi. Each non-Seoul entry carries its actual city or province.
 
+The same daily run checks the [Korean Amphibian and Reptile Association membership directory](https://reptile.or.kr/html/membership/introduction.php) for storefront review candidates. It uses the Seoul, Gyeonggi and Incheon rows from one roster request and deduplicates against the feed, membership IDs, business names and profile links. Membership and registered location alone do not establish a storefront. A workflow run's summary lists business labels, region, member ID and a public HTTPS profile when supplied. Registered addresses, owner names and phone numbers are excluded. Only a separate review of the business's reptile specialty, visitor-facing address and current visit policy adds a shop to the app.
+
 The [Seoul refresh workflow](.github/workflows/refresh-seoul.yml) runs daily at 07:43 KST and can be run manually. It collects reptile event dates and notices from the [aT Center announcement page](https://litt.ly/at_center) and the [PaDong event gallery](https://padongexpo.com/fair-schedule). It follows PaDong's linked details only when the gallery, date and venue can be recognized. Each event stores the address source separately from the schedule. The collected schedule keeps the last confirmation on network errors, unfamiliar formats and missing entries from rotating announcement pages. Events age out after 60 days. The raw URL tracks workflow commits directly. Event venue pins come from the public maps maintained by [Visit Seoul for aT Center](https://english.visitseoul.net/attractions/aT-Center/ENP029561) and [the Korea Tourism Organization for Songdo ConvensiA](https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?menuSn=351&vcontsId=92020).
 
 The [reviewed listings](scripts/seoul_editorial.json) use public storefront pages, breeder channels and clinic service pages. Visit and contact details follow the operator's published scope. Breeder listings exclude private addresses. Clinic information is reviewed against published reptile service and appointment information. Review the cited page before changing an editorial check date. Automatic event collection leaves those dates as reviewed. Featured breeder records reflect their published breeding programs and contact channels. Event participation requires a separate official roster.
@@ -59,7 +61,7 @@ The [reviewed listings](scripts/seoul_editorial.json) use public storefront page
 To update the snapshot after changing the editorial file, run the collector without flags. Use the dry run to check live sources and the network-free check to validate the committed snapshot.
 
 ```sh
-python -m unittest discover -s scripts -p 'test_refresh_seoul.py'
+python -m unittest discover -s scripts -p 'test*seoul*.py'
 python scripts/refresh_seoul.py --dry-run
 python scripts/refresh_seoul.py --check
 ```

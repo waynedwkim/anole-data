@@ -146,6 +146,48 @@
       "checkedAt": "2026-12-08"
     },
     {
+      "id": "kr-shop-dragon-training",
+      "kind": "shop",
+      "name": "드래곤길들이기 파충류샵",
+      "area": "서울 관악구 / Gwanak, Seoul",
+      "summaryEN": "A reptile shop in Bongcheon-dong specializing in crested geckos. Its business profile provides the shop address and animal listings.",
+      "summaryKO": "봉천동의 크레스티드 게코 전문 파충류 매장입니다. 매장에서 운영하는 피들 프로필에 주소와 분양 개체가 나와 있습니다.",
+      "url": "https://www.feedle.me/profile/40f40b98-e670-4de6-a4b0-4c27de0c99b4",
+      "sourceURL": "https://www.feedle.me/profile/40f40b98-e670-4de6-a4b0-4c27de0c99b4",
+      "species": [
+        "크레스티드 게코",
+        "Crested gecko"
+      ],
+      "aliases": [
+        "드래곤 길들이기 파충류샵",
+        "드래곤길들이기샵",
+        "드래곤 길들이기"
+      ],
+      "address": "서울특별시 관악구 봉천로 524 2층",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "kr-shop-gecko-island",
+      "kind": "shop",
+      "name": "게코아일랜드",
+      "area": "인천 미추홀구 / Michuhol, Incheon",
+      "summaryEN": "Reptile shop in Juan-dong specializing in geckos. Its own channel publishes the storefront and visit announcements.",
+      "summaryKO": "주안동의 게코 전문 파충류 매장입니다. 공식 채널에서 매장 위치와 방문 안내를 볼 수 있습니다.",
+      "url": "https://www.youtube.com/channel/UC4QaZIdYr2_-t-LJe8gNLOw",
+      "sourceURL": "https://www.youtube.com/channel/UC4QaZIdYr2_-t-LJe8gNLOw",
+      "species": [
+        "크레스티드 게코",
+        "Crested gecko"
+      ],
+      "aliases": [
+        "Gecko Island",
+        "파충류샵 게코아일랜드",
+        "게코 아일랜드"
+      ],
+      "address": "인천광역시 미추홀구 주안서로 7 3층",
+      "checkedAt": "2026-12-08"
+    },
+    {
       "id": "kr-shop-korybeanz",
       "kind": "shop",
       "name": "코리빈즈",

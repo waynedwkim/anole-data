@@ -11,6 +11,7 @@ from refresh_seoul import (
     at_events,
     padong_events,
     refresh,
+    store_review,
     validate,
 )
 
@@ -123,6 +124,16 @@ class SeoulRefreshTests(unittest.TestCase):
         only_event = at_events(self.read, TODAY)[0]
         self.assertEqual("2027-01-03", only_event["startDate"])
         self.assertEqual(only_event["startDate"], only_event["endDate"])
+
+    def test_unavailable_store_review_leaves_verified_feed_alone(self):
+        snapshot = self.collect()
+
+        def unavailable(_url):
+            raise OSError("site unavailable")
+
+        self.assertEqual([], store_review(unavailable, snapshot["listings"], self.warnings.append))
+        self.assertEqual(2, len(snapshot["events"]))
+        self.assertIn("Storefront review source unavailable", self.warnings[-1])
 
     def test_wrong_url_and_invalid_range_are_rejected(self):
         self.pages[AT_SCHEDULE] = at_page(url="https://example.com/ticket")

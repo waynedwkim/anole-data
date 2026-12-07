@@ -16,6 +16,7 @@ from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
 
 from refresh_tokyo import Page, SourceError, check, parse_date, require_https, stable_checks
+from seoul_shop_candidates import MEMBER_DIRECTORY, MEMBER_HOST, shop_candidates
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "v2" / "seoul.json"
@@ -23,7 +24,7 @@ EDITORIAL = ROOT / "scripts" / "seoul_editorial.json"
 SEOUL_ZONE = ZoneInfo("Asia/Seoul")
 AT_SCHEDULE = "https://litt.ly/at_center"
 PADONG_SCHEDULE = "https://padongexpo.com/fair-schedule"
-SOURCE_HOSTS = {"litt.ly", "padongexpo.com"}
+SOURCE_HOSTS = {"litt.ly", "padongexpo.com", MEMBER_HOST}
 USER_AGENT = "Anole-Directory/1.0 (+https://github.com/waynedwkim/anole-data)"
 MAX_RESPONSE = 2_000_000
 MAX_EVENTS = 12
@@ -343,6 +344,14 @@ def write_snapshot(snapshot):
             temp.unlink(missing_ok=True)
 
 
+def store_review(read, listings, warn):
+    try:
+        return shop_candidates(read(MEMBER_DIRECTORY), listings)
+    except FETCH_ERRORS as error:
+        warn(f"Storefront review source unavailable ({error})")
+        return []
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
@@ -368,6 +377,7 @@ def main():
 
     today = datetime.now(SEOUL_ZONE).date()
     snapshot = refresh(previous, editorial, fetch, today, warn)
+    candidates = store_review(fetch, snapshot["listings"], warn)
     changed = snapshot != previous
     if changed and not options.dry_run:
         write_snapshot(snapshot)
@@ -375,11 +385,18 @@ def main():
     upcoming = sum(row["status"] == "scheduled" and parse_date(row["endDate"]) >= today
                    for row in snapshot["events"])
     result = (f"Seoul revision {snapshot['revision']} ({action}): {len(snapshot['listings'])} listings, "
-              f"{upcoming} upcoming events, {len(warnings)} source warnings.")
+              f"{upcoming} upcoming events, {len(candidates)} storefront candidates, "
+              f"{len(warnings)} source warnings.")
     print(result)
     if summary := os.environ.get("GITHUB_STEP_SUMMARY"):
         with open(summary, "a", encoding="utf-8") as handle:
             handle.write("\n".join([result, *(f"- {warning}" for warning in warnings), ""]))
+            if candidates:
+                handle.write("\n### Storefront candidates pending review\n\n")
+                handle.write(f"[Association membership directory]({MEMBER_DIRECTORY})\n\n")
+                for item in candidates:
+                    detail = f" — {item['url']}" if item["url"] else ""
+                    handle.write(f"- {item['name']} · {item['region']} · {item['id']}{detail}\n")
 
 
 if __name__ == "__main__":
