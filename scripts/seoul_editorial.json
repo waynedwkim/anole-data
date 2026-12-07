@@ -1,0 +1,254 @@
+{
+  "listings": [
+    {
+      "id": "kr-breeder-domabemsoop",
+      "kind": "breeder",
+      "name": "도마뱀숲",
+      "area": "인천 서구 / Seo, Incheon",
+      "summaryEN": "Incheon breeder of crested geckos, African fat-tailed geckos, bearded dragons and veiled chameleons. Inquiries are available through its public site. It does not operate a walk-in shop.",
+      "summaryKO": "크레스티드 게코, 펫테일 게코, 비어디드래곤, 베일드 카멜레온을 브리딩합니다. 문의는 공식 사이트에서 받고 오프라인 매장은 운영하지 않습니다.",
+      "url": "https://domabemsoop.com/about-us/",
+      "sourceURL": "https://domabemsoop.com/about-us/",
+      "species": [
+        "크레스티드 게코",
+        "Crested gecko",
+        "펫테일 게코",
+        "African fat-tailed gecko",
+        "비어디드래곤",
+        "Bearded dragon",
+        "베일드 카멜레온",
+        "Veiled chameleon"
+      ],
+      "aliases": [
+        "Domabemsoop"
+      ],
+      "contactURL": "https://domabemsoop.com/about-us/",
+      "contactScope": "general",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "kr-breeder-hello-gecko",
+      "kind": "breeder",
+      "name": "헬로게코",
+      "area": "경기 남양주시 / Namyangju, Gyeonggi",
+      "summaryEN": "A crested gecko breeder with a public shop in Namyangju. The official contact page provides current visit and inquiry information.",
+      "summaryKO": "남양주에서 크레스티드 게코를 브리딩합니다. 매장 방문과 개체 문의는 공식 매장 안내에서 확인할 수 있습니다.",
+      "url": "https://hellogcekogood.com/",
+      "sourceURL": "https://hellogcekogood.com/20",
+      "species": [
+        "크레스티드 게코",
+        "Crested gecko"
+      ],
+      "aliases": [
+        "Hello Gecko"
+      ],
+      "contactURL": "https://hellogcekogood.com/20",
+      "contactScope": "general",
+      "checkedAt": "2026-12-08",
+      "featured": true
+    },
+    {
+      "id": "kr-breeder-nest-reptile",
+      "kind": "breeder",
+      "name": "네스트렙타일",
+      "area": "서울 서대문구 / Seodaemun, Seoul",
+      "summaryEN": "A crested gecko breeder in Hongje-dong. Its official KakaoTalk channel welcomes inquiries about its geckos.",
+      "summaryKO": "홍제동에서 크레스티드 게코를 브리딩합니다. 공식 카카오톡 채널에서 개체 문의를 받습니다.",
+      "url": "https://pf.kakao.com/_YvekG",
+      "sourceURL": "https://pf.kakao.com/_YvekG",
+      "species": [
+        "크레스티드 게코",
+        "Crested gecko"
+      ],
+      "aliases": [
+        "Nest Reptile",
+        "네스트 렙타일"
+      ],
+      "contactURL": "https://pf.kakao.com/_YvekG/chat",
+      "contactScope": "general",
+      "checkedAt": "2026-12-08",
+      "featured": true
+    },
+    {
+      "id": "kr-clinic-acris",
+      "kind": "clinic",
+      "name": "아크리스 동물의료센터",
+      "area": "서울 강남구 / Gangnam, Seoul",
+      "summaryEN": "The clinic's reptile department lists care for lizards, chameleons and snakes. Call the clinic to confirm care for your species and book a visit.",
+      "summaryKO": "파충류 진료 안내에 도마뱀, 카멜레온, 뱀 진료가 나와 있습니다. 예약할 때 맡길 동물의 종을 알려 주세요.",
+      "url": "https://www.acrisamc.co.kr/",
+      "sourceURL": "https://www.acrisamc.co.kr/bbs/board.php?bo_table=reptilia&top=3&sub=3",
+      "species": [
+        "도마뱀",
+        "Lizards",
+        "카멜레온",
+        "Chameleons",
+        "뱀",
+        "Snakes"
+      ],
+      "aliases": [
+        "Acris Animal Medical Center",
+        "아크리스"
+      ],
+      "address": "서울특별시 강남구 봉은사로104길 10 동화빌딩 3층",
+      "phone": "+8225837582",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "kr-clinic-eco",
+      "kind": "clinic",
+      "name": "에코특수동물병원",
+      "area": "서울 송파구 / Songpa, Seoul",
+      "summaryEN": "The Songpa clinic lists lizard and turtle care and offers consultations in English. It takes appointments by phone and KakaoTalk.",
+      "summaryKO": "도마뱀과 거북이를 진료하며 영어 상담이 가능합니다. 전화 또는 카카오톡으로 예약할 수 있습니다.",
+      "url": "https://www.ecoanimal.co.kr/",
+      "sourceURL": "https://www.ecoanimal.co.kr/",
+      "species": [
+        "도마뱀",
+        "Lizards",
+        "거북이",
+        "Turtles"
+      ],
+      "aliases": [
+        "Eco Exotic Animal Hospital",
+        "에코동물병원"
+      ],
+      "address": "서울특별시 송파구 동남로 161 1~2층",
+      "phone": "+8224432222",
+      "contactURL": "https://www.ecoanimal.co.kr/",
+      "contactScope": "general",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "kr-clinic-snu-vmth",
+      "kind": "clinic",
+      "name": "서울대학교 수의과대학 동물병원",
+      "area": "서울 관악구 / Gwanak, Seoul",
+      "summaryEN": "The Wildlife and Exotic Animal Service at the Gwanak hospital lists turtle and lizard care. Check its appointment and emergency hours before visiting.",
+      "summaryKO": "관악캠퍼스 동물병원 야생동물·특수동물과에서 거북이와 도마뱀을 진료합니다. 방문 전에 예약과 응급진료 시간을 확인해 주세요.",
+      "url": "https://vmth.snu.ac.kr/",
+      "sourceURL": "https://vmth.snu.ac.kr/subject/wildlife.do",
+      "species": [
+        "도마뱀",
+        "Lizards",
+        "거북이",
+        "Turtles"
+      ],
+      "aliases": [
+        "Seoul National University Veterinary Medical Teaching Hospital",
+        "SNU VMTH",
+        "서울대 동물병원"
+      ],
+      "address": "서울특별시 관악구 관악로 1 서울대학교 동물병원",
+      "phone": "+8228808661",
+      "contactURL": "https://vmth.snu.ac.kr/treat/consultationTime.do",
+      "contactScope": "general",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "kr-shop-korybeanz",
+      "kind": "shop",
+      "name": "코리빈즈",
+      "area": "서울 노원구 / Nowon, Seoul",
+      "summaryEN": "Reptile shop in Nowon. Its official profile publishes the storefront details and links for inquiries.",
+      "summaryKO": "서울 노원구 파충류 매장입니다. 공식 프로필에서 매장 주소와 문의 채널을 확인할 수 있습니다.",
+      "url": "https://www.instagram.com/korybeanz/",
+      "sourceURL": "https://www.instagram.com/korybeanz/",
+      "species": [],
+      "aliases": [
+        "Korybeanz",
+        "코리 빈즈"
+      ],
+      "address": "서울특별시 노원구 동일로173가길 128 1층",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "kr-shop-nest-reptile",
+      "kind": "shop",
+      "name": "네스트렙타일",
+      "area": "서울 서대문구 / Seodaemun, Seoul",
+      "summaryEN": "Crested gecko shop in Hongje-dong. See its official KakaoTalk channel for visit details.",
+      "summaryKO": "홍제동에 있는 크레스티드 게코 전문 매장입니다. 방문 정보는 공식 카카오톡 채널에서 확인할 수 있습니다.",
+      "url": "https://pf.kakao.com/_YvekG",
+      "sourceURL": "https://pf.kakao.com/_YvekG",
+      "species": [
+        "크레스티드 게코",
+        "Crested gecko"
+      ],
+      "aliases": [
+        "Nest Reptile",
+        "네스트 렙타일"
+      ],
+      "address": "서울특별시 서대문구 통일로39가길 1 지하 1층",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "kr-shop-reptile-shop-mokdong",
+      "kind": "shop",
+      "name": "렙타일샵",
+      "area": "서울 양천구 / Yangcheon, Seoul",
+      "summaryEN": "Reptile shop in Sinjeong-dong that lists crested geckos and in-store transactions on its public Feedle business profile.",
+      "summaryKO": "신정동 파충류 매장입니다. 매장에서 운영하는 피들 프로필에서 크레스티드 게코 분양과 매장 거래를 안내합니다.",
+      "url": "https://www.feedle.me/profile/ca23a9a6-256d-41a4-9575-8c49d9f8b4e8",
+      "sourceURL": "https://www.feedle.me/profile/ca23a9a6-256d-41a4-9575-8c49d9f8b4e8",
+      "species": [
+        "크레스티드 게코",
+        "Crested gecko"
+      ],
+      "aliases": [
+        "ReptileShop",
+        "렙타일 샵"
+      ],
+      "address": "서울특별시 양천구 목동로25길 28 1층",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "kr-shop-seoul-reptile",
+      "kind": "shop",
+      "name": "서울렙타일",
+      "area": "서울 중구 / Jung, Seoul",
+      "summaryEN": "Reptile and amphibian shop near Chungjeongno station. The official site lists supplies, available animals and store details.",
+      "summaryKO": "충정로역 인근에서 양서류·파충류와 사육 용품을 취급합니다. 공식 사이트에서 매장 정보와 분양 안내를 볼 수 있습니다.",
+      "url": "https://www.seoulreptile.co.kr/",
+      "sourceURL": "https://www.seoulreptile.co.kr/",
+      "species": [
+        "파충류",
+        "Reptiles",
+        "양서류",
+        "Amphibians"
+      ],
+      "aliases": [
+        "Seoul Reptile",
+        "서울 렙타일"
+      ],
+      "address": "서울특별시 중구 서소문로 8 2층 202호",
+      "checkedAt": "2026-12-08"
+    },
+    {
+      "id": "kr-shop-the-zoo",
+      "kind": "shop",
+      "name": "더쥬",
+      "area": "경기 군포시 / Gunpo, Gyeonggi",
+      "summaryEN": "Gunpo reptile and amphibian shop. Its official catalog covers geckos, other lizards, snakes and frogs.",
+      "summaryKO": "군포에서 게코, 그 밖의 도마뱀, 뱀과 개구리 등을 취급합니다. 공식 사이트에서 방문 안내를 확인할 수 있습니다.",
+      "url": "https://xn--9m1b023b.com/",
+      "sourceURL": "https://xn--9m1b023b.com/",
+      "species": [
+        "게코",
+        "Geckos",
+        "도마뱀",
+        "Lizards",
+        "뱀",
+        "Snakes",
+        "개구리",
+        "Frogs"
+      ],
+      "aliases": [
+        "The Zoo",
+        "더 쥬"
+      ],
+      "address": "경기도 군포시 공단로 296 알파건물 4층",
+      "checkedAt": "2026-12-08"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+name: Refresh Seoul directory
+
+on:
+  schedule:
+    - cron: "43 22 * * *" # 07:43 KST every day
+  workflow_dispatch: {}
+  pull_request:
+    paths:
+      - ".github/workflows/refresh-seoul.yml"
+      - "scripts/refresh_seoul.py"
+      - "scripts/refresh_tokyo.py"
+      - "scripts/tokyo_coordinates.py"
+      - "scripts/test_refresh_seoul.py"
+      - "scripts/seoul_editorial.json"
+      - "v2/seoul.json"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: seoul-directory-${{ github.event_name == 'pull_request' && github.ref || 'publish' }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s scripts -p 'test_refresh_seoul.py'
+      - run: python scripts/refresh_seoul.py --check
+
+  collect:
+    needs: validate
+    if: github.event_name != 'pull_request' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Read official sources and validate the snapshot
+        run: |
+          python scripts/refresh_seoul.py
+          python scripts/refresh_seoul.py --check
+      - name: Publish Seoul feed changes
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          if git diff --quiet -- v2/seoul.json; then
+            echo "No public data change."
+            exit 0
+          fi
+          git add -- v2/seoul.json
+          git -c user.name="waynedwkim" -c user.email="kjs140611@gmail.com" commit -m "Refresh Seoul directory"
+          if ! git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"; then
+            git pull --rebase origin "$DEFAULT_BRANCH"
+            python scripts/refresh_seoul.py --check
+            git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+          fi
