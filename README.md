@@ -1,8 +1,9 @@
 # anole-data
 
-Public data feed for the [Anole](https://github.com/waynedwkim/anole) iOS app (US reptile shop & expo finder).
+Public directory data for the Anole iPhone app in the United States, Tokyo and the Seoul area.
 
 - `events.json` — upcoming US reptile expo events. The app fetches this at launch, so updating this file updates every installed app without an App Store release.
+- `v2/tokyo.json` and `v2/seoul.json` supply shops, breeders, reptile clinics and expo dates to Anole 1.1.
 
 ## events.json schema
 
@@ -21,7 +22,7 @@ Public data feed for the [Anole](https://github.com/waynedwkim/anole) iOS app (U
 }
 ```
 
-Every event must carry a `source` URL where the date is verifiable. Events are curated from official organizer calendars; automated refresh via scheduled scraping is planned.
+Every US event carries a `source` URL for its dates. The [weekly refresh](.github/workflows/refresh-events.yml) checks supported organizer feeds each Monday at 13:00 UTC, preserves manually added future dates and rebuilds the downloadable calendars.
 
 ## Submissions
 
