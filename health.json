@@ -1,14 +1,21 @@
 {
-  "checkedAt": "2026-12-08",
-  "totalEvents": 196,
+  "checkedAt": "2026-12-15",
+  "totalEvents": 188,
   "states": 25,
   "seriesTracked": 35,
-  "seriesWithEvents": 18,
+  "seriesWithEvents": 15,
   "empty": [
     {
       "id": "all-maryland-reptile-show",
       "name": "All Maryland Reptile Show",
       "website": "https://mdreptilefarm.com/events/",
+      "upcoming": 0,
+      "lastDate": null
+    },
+    {
+      "id": "cin-city-reptile-show",
+      "name": "Cin City Reptile Show",
+      "website": "https://www.cincityreptileshow.com/",
       "upcoming": 0,
       "lastDate": null
     },
@@ -44,6 +51,13 @@
       "id": "massachusetts-reptile-expo",
       "name": "Massachusetts Reptile Expo",
       "website": "https://www.neherp.com/pages/massachusetts-reptile-expo",
+      "upcoming": 0,
+      "lastDate": null
+    },
+    {
+      "id": "michigan-reptile-show",
+      "name": "Michigan Reptile Show",
+      "website": "https://www.michiganreptileshow.com/",
       "upcoming": 0,
       "lastDate": null
     },
@@ -104,6 +118,13 @@
       "lastDate": null
     },
     {
+      "id": "show-me-reptile-show",
+      "name": "Show Me Reptile & Exotic Show",
+      "website": "https://showmereptileshow.com/shows/event-calendar",
+      "upcoming": 0,
+      "lastDate": null
+    },
+    {
       "id": "tucson-reptile-show",
       "name": "Tucson Reptile & Amphibian Show",
       "website": "https://tucsonreptileshow.com/",
@@ -126,27 +147,6 @@
     }
   ],
   "expiring": [
-    {
-      "id": "michigan-reptile-show",
-      "name": "Michigan Reptile Show",
-      "website": "https://www.michiganreptileshow.com/",
-      "upcoming": 1,
-      "lastDate": "2026-12-12"
-    },
-    {
-      "id": "cin-city-reptile-show",
-      "name": "Cin City Reptile Show",
-      "website": "https://www.cincityreptileshow.com/",
-      "upcoming": 1,
-      "lastDate": "2026-12-13"
-    },
-    {
-      "id": "show-me-reptile-show",
-      "name": "Show Me Reptile & Exotic Show",
-      "website": "https://showmereptileshow.com/shows/event-calendar",
-      "upcoming": 1,
-      "lastDate": "2026-12-13"
-    },
     {
       "id": "all-ohio-reptile-show",
       "name": "All Ohio Reptile Show",
