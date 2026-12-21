@@ -1,14 +1,21 @@
 {
-  "checkedAt": "2026-12-15",
+  "checkedAt": "2026-12-21",
   "totalEvents": 188,
   "states": 25,
   "seriesTracked": 35,
-  "seriesWithEvents": 15,
+  "seriesWithEvents": 13,
   "empty": [
     {
       "id": "all-maryland-reptile-show",
       "name": "All Maryland Reptile Show",
       "website": "https://mdreptilefarm.com/events/",
+      "upcoming": 0,
+      "lastDate": null
+    },
+    {
+      "id": "all-ohio-reptile-show",
+      "name": "All Ohio Reptile Show",
+      "website": "https://www.facebook.com/AllOhioReptileShow",
       "upcoming": 0,
       "lastDate": null
     },
@@ -37,6 +44,13 @@
       "id": "hamburg-reptile-show",
       "name": "Hamburg Reptile Show",
       "website": "https://hamburgreptileshow.com/",
+      "upcoming": 0,
+      "lastDate": null
+    },
+    {
+      "id": "kalamazoo-reptile-expo",
+      "name": "Kalamazoo Reptile Expo",
+      "website": "https://collisonzoo.com/kalamazooreptileexpo/",
       "upcoming": 0,
       "lastDate": null
     },
@@ -147,20 +161,6 @@
     }
   ],
   "expiring": [
-    {
-      "id": "all-ohio-reptile-show",
-      "name": "All Ohio Reptile Show",
-      "website": "https://www.facebook.com/AllOhioReptileShow",
-      "upcoming": 1,
-      "lastDate": "2026-12-19"
-    },
-    {
-      "id": "kalamazoo-reptile-expo",
-      "name": "Kalamazoo Reptile Expo",
-      "website": "https://collisonzoo.com/kalamazooreptileexpo/",
-      "upcoming": 1,
-      "lastDate": "2026-12-19"
-    },
     {
       "id": "cleveland-reptile-show",
       "name": "Cleveland Reptile Show & Sale",
