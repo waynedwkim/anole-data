@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
-  "updatedAt": "2026-12-08",
+  "revision": 3,
+  "updatedAt": "2026-12-22",
   "listings": [
     {
       "id": "kr-breeder-domabemsoop",
@@ -328,7 +328,7 @@
       "endDate": "2026-12-27",
       "url": "https://padongexpo.com/12-dre-is",
       "sourceURL": "https://padongexpo.com/12-dre-is",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-22",
       "status": "scheduled",
       "participants": []
     },
@@ -344,7 +344,7 @@
       "endDate": "2026-12-27",
       "url": "https://booking.naver.com/booking/5/bizes/1737789",
       "sourceURL": "https://litt.ly/at_center",
-      "checkedAt": "2026-12-08",
+      "checkedAt": "2026-12-22",
       "status": "scheduled",
       "participants": [],
       "latitude": 37.467138,
